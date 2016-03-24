@@ -5,6 +5,7 @@
 - [Build your own Lisp](http://www.buildyourownlisp.com/)
 - [Understanding and Using C Pointers](http://www.amazon.com/Understanding-Using-Pointers-Richard-Reese/dp/1449344186)
 - [The C Programming Language](http://www.amazon.com/The-Programming-Language-Brian-Kernighan/dp/0131103628)
+- [GTK v1.2 Tutorial](http://www.gtk.org/tutorial1.2/gtk_tut.html)
 
 ### Inactive
 - [Learn C the Hard Way](http://c.learncodethehardway.org/book/)
@@ -12,4 +13,3 @@
 - [Secure Coding in C and C++](http://www.amazon.com/Secure-Coding-Edition-Software-Engineering/dp/0321822137/ref=oosr)
 - [Expert C Programming](http://www.amazon.com/Expert-Programming-Peter-van-Linden/dp/0131774298)
 - [C Programming (Geeks for Geeks)](http://www.geeksforgeeks.org/c/)
-- [GTK v1.2 Tutorial](http://www.gtk.org/tutorial1.2/gtk_tut.html)
