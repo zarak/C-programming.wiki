@@ -2,7 +2,7 @@
 ### Completed
 
 ### In Progress
-- [Build your own Lisp](http://www.buildyourownlisp.com/)
+- [Build Your Own Lisp](http://www.buildyourownlisp.com/)
 - [Understanding and Using C Pointers](http://www.amazon.com/Understanding-Using-Pointers-Richard-Reese/dp/1449344186)
 - [The C Programming Language](http://www.amazon.com/The-Programming-Language-Brian-Kernighan/dp/0131103628)
 
