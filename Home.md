@@ -4,6 +4,7 @@
 ### In Progress
 - [Build Your Own Lisp](http://www.buildyourownlisp.com/)
 - [Understanding and Using C Pointers](http://www.amazon.com/Understanding-Using-Pointers-Richard-Reese/dp/1449344186)
+- [Linux Systems Programming (Pluralsight)](https://app.pluralsight.com/library/courses/linux-systems-programming/table-of-contents)
 
 
 ### Inactive
