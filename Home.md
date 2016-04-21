@@ -17,4 +17,4 @@
 - [C Programming (Geeks for Geeks)](http://www.geeksforgeeks.org/c/)
 - [GTK v1.2 Tutorial](http://www.gtk.org/tutorial1.2/gtk_tut.html)
 - [Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/)
-- [Linux Systems Programming](http://www.amazon.com/Linux-System-Programming-Talking-Directly/dp/1449339530) by Robert Love
+- [Linux System Programming](http://www.amazon.com/Linux-System-Programming-Talking-Directly/dp/1449339530) by Robert Love
