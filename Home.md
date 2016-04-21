@@ -16,3 +16,4 @@
 - [Expert C Programming](http://www.amazon.com/Expert-Programming-Peter-van-Linden/dp/0131774298)
 - [C Programming (Geeks for Geeks)](http://www.geeksforgeeks.org/c/)
 - [GTK v1.2 Tutorial](http://www.gtk.org/tutorial1.2/gtk_tut.html)
+- [Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/)
